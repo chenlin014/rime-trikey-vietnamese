@@ -8,6 +8,7 @@ recipe:
 install_files: >-
   *.yaml
   lua/trikey_viet_translator.lua
+  lua/vietnamese.lua
   lua/common/trikey.lua
   lua/common/trans_filter.lua
   lua/common/uneaten_space.lua
